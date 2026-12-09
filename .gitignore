@@ -1,0 +1,15 @@
+# Build e IDE (.NET / Visual Studio)
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Node
+node_modules/
+dist/
+
+# Segredos locais
+.env
+.env.local
+*.pfx

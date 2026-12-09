@@ -1,4 +1,31 @@
-# Sound — API + Front
+# 🎵 Sound
+
+Plataforma de música completa: **API em ASP.NET Core** + **site em React**. Explore artistas, álbuns e playlists, curta músicas, monte sua biblioteca e ouça com player e fila de reprodução.
+
+## ✨ Funcionalidades
+
+- Catálogo de **músicas, álbuns, artistas e gêneros**, com busca
+- **Playlists** (públicas ou privadas), **biblioteca**, **curtidas** e **histórico**
+- **Player** com fila de reprodução
+- Login com **JWT**; o endereço do áudio só é liberado para usuários logados
+- **Painel de administrador** para gerenciar músicas, com upload de áudio e capas pelo **Cloudinary**
+- Visitante navega livre. Ao tentar tocar ou curtir, o login abre no painel lateral e a ação é concluída depois de entrar
+
+## 🧰 Tecnologias
+
+| Camada | Tecnologias |
+|---|---|
+| API | C#, ASP.NET Core 10, Entity Framework Core, SQL Server, JWT, BCrypt, Cloudinary, Swagger |
+| Front | React 19, TypeScript, Vite, React Router 7, Axios |
+| Banco | SQL Server (*database-first*, com scripts SQL) |
+
+## 📸 Telas
+
+<!-- TODO: adicionar prints (Home, Explorar, Player, Biblioteca, Admin) em docs/ -->
+
+---
+
+## 📦 Guia de instalação
 
 ```
 Sound/
